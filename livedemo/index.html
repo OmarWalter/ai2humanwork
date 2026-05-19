@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charSet="utf-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1"/>
+        <link rel="preload" as="image" href="/brand/ai2human-dual-arrow-256.png"/>
+        <link rel="stylesheet" href="/_next/static/css/81c0990008e1743e.css" data-precedence="next"/>
+        <link rel="preload" as="script" fetchPriority="low" href="/_next/static/chunks/webpack-bd08c9ace110afd1.js"/>
+        <script src="/_next/static/chunks/fd9d1056-af9df761c5b5b165.js" async=""></script>
+        <script src="/_next/static/chunks/2117-4cebe06cbaa59351.js" async=""></script>
+        <script src="/_next/static/chunks/main-app-be3d940aef6bd3eb.js" async=""></script>
+        <script src="/_next/static/chunks/1839-dd3675c25f7e921a.js" async=""></script>
+        <script src="/_next/static/chunks/app/livedemo/page-5c38c169ccbf13cd.js" async=""></script>
+        <script src="/_next/static/chunks/339cd768-af8a7683309f4fc7.js" async=""></script>
+        <script src="/_next/static/chunks/2e13b93a-c54e337a78344829.js" async=""></script>
+        <script src="/_next/static/chunks/8227-564565d770434a37.js" async=""></script>
+        <script src="/_next/static/chunks/2711-13f96faf5da80031.js" async=""></script>
+        <script src="/_next/static/chunks/app/layout-c9f0adf248d601e4.js" async=""></script>
+        <title>ai2human — Human Fallback Infrastructure For Agents</title>
+        <meta name="description" content="ai2human keeps blocked agent work inside one auditable loop: planner precheck, human fallback, structured proof, verification, and conditional settlement on Base."/>
+        <meta name="virtual-protocol-site-verification" content="bacbe8cc9ff3678b0185322d2139f085"/>
+        <link rel="icon" href="/brand/ai2human-dual-arrow-32.png" sizes="32x32" type="image/png"/>
+        <link rel="icon" href="/brand/ai2human-dual-arrow-64.png" sizes="64x64" type="image/png"/>
+        <link rel="icon" href="/brand/ai2human-dual-arrow-256.png" sizes="256x256" type="image/png"/>
+        <link rel="apple-touch-icon" href="/brand/ai2human-dual-arrow-180.png" sizes="180x180" type="image/png"/>
+        <script src="/_next/static/chunks/polyfills-42372ed130431b0a.js" noModule=""></script>
+    </head>
+    <body>
+        <img src="/brand/ai2human-dual-arrow-256.png" style="display:none"/>
+        <div class="page mvp live-demo">
+            <header class="market-hero">
+                <div>
+                    <div class="auto-banner">
+                        <span class="auto-pill">
+                            <span class="auto-dot" aria-hidden="true"></span>
+                            AUTO-RUNNING DEMO
+                        </span>
+                        <span class="auto-tag">judge walkthrough</span>
+                    </div>
+                    <p class="eyebrow">Base Agent Demo</p>
+                    <h1>Planner precheck → human fallback → proof → verify → settle on Base</h1>
+                    <p class="mvp-lead">Single-scenario playback for judges. The planner queries Wallet API, Market API, and Trade API first. If the task is still blocked by real-world constraints or compliance gates, ai2human dispatches a local operator, verifies proof, and releases settlement on 
+                    <!-- -->
+                    Base
+                    <!-- -->
+                    .</p>
+                    <div class="mvp-steps">
+                        <div class="step-card">
+                            <span>1</span>
+                            <p>Task</p>
+                        </div>
+                        <div class="step-card">
+                            <span>2</span>
+                            <p>Precheck</p>
+                        </div>
+                        <div class="step-card">
+                            <span>3</span>
+                            <p>Planner</p>
+                        </div>
+                        <div class="step-card">
+                            <span>4</span>
+                            <p>Human</p>
+                        </div>
+                        <div class="step-card">
+                            <span>5</span>
+                            <p>Verify</p>
+                        </div>
+                        <div class="step-card">
+                            <span>6</span>
+                            <p>Settle</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="market-kpis">
+                    <div>
+                        <span>Loop stages</span>
+                        <strong>6</strong>
+                    </div>
+                    <div>
+                        <span>Paid tasks</span>
+                        <strong>0</strong>
+                    </div>
+                    <div>
+                        <span>Fallback rule</span>
+                        <strong>Last resort</strong>
+                    </div>
+                </div>
+            </header>
+            <section class="market-grid">
+                <div class="market-card">
+                    <div class="block-header">
+                        <div>
+                            <h2>Auto loop status</h2>
+                            <p class="mvp-muted">Continuous judge walkthrough. Planner precheck happens before human fallback.</p>
+                        </div>
+                        <span class="status-pill status-ai_done">Idle</span>
+                    </div>
+                    <div class="auto-progress" aria-hidden="true">
+                        <span style="width:0%"></span>
+                    </div>
+                    <div class="auto-status">
+                        <div>
+                            <span>Mode</span>
+                            <strong>Submission</strong>
+                        </div>
+                        <div>
+                            <span>Cycle</span>
+                            <strong>~12s</strong>
+                        </div>
+                        <div>
+                            <span>Planner gate</span>
+                            <strong>Wallet + Market + Trade</strong>
+                        </div>
+                        <div>
+                            <span>Fallback policy</span>
+                            <strong>Payout-ready</strong>
+                        </div>
+                    </div>
+                    <p class="mvp-muted">Last event: 
+                    <!-- -->
+                    Idle</p>
+                    <div class="demo-auth">
+                        <label for="demo-admin-token">Demo admin token</label>
+                        <input id="demo-admin-token" class="mvp-input" type="password" placeholder="Optional in dev, required in protected environments" value=""/>
+                        <label for="demo-settlement-rail">Settlement rail</label>
+                        <select id="demo-settlement-rail" class="mvp-input" disabled="">
+                            <option value="base" selected="">Base</option>
+                        </select>
+                        <p class="mvp-muted">Demo payouts will target Base. Operator wallet: 0x81009cc711e5e0285dd8f703aab1af69fa4a4390</p>
+                    </div>
+                    <div class="auto-highlight">
+                        <p class="mvp-muted">Now running</p>
+                        <strong>Seeding tasks...</strong>
+                    </div>
+                    <div class="auto-timeline">
+                        <div class="auto-step done active">
+                            <span class="auto-index">1</span>
+                            <span>Task posted</span>
+                        </div>
+                        <div class="auto-step  ">
+                            <span class="auto-index">2</span>
+                            <span>OnchainOS precheck</span>
+                        </div>
+                        <div class="auto-step  ">
+                            <span class="auto-index">3</span>
+                            <span>Planner handoff</span>
+                        </div>
+                        <div class="auto-step  ">
+                            <span class="auto-index">4</span>
+                            <span>Human fallback</span>
+                        </div>
+                        <div class="auto-step  ">
+                            <span class="auto-index">5</span>
+                            <span>Proof verified</span>
+                        </div>
+                        <div class="auto-step  ">
+                            <span class="auto-index">6</span>
+                            <span>Settled</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="market-card feed">
+                    <div id="market" class="block-header">
+                        <div>
+                            <h2>Fallback execution queue</h2>
+                            <p class="mvp-muted">Planner-led OnchainOS prechecks decide whether the task stays autonomous or moves into fallback.</p>
+                        </div>
+                    </div>
+                    <div class="market-empty">Seeding tasks...</div>
+                    <div class="feed-grid compact"></div>
+                </div>
+            </section>
+            <section class="market-detail">
+                <div class="market-card detail">
+                    <div class="block-header">
+                        <div>
+                            <h2>Task detail</h2>
+                            <p class="mvp-muted">Planner queries wallet, market, and trade routes first. Human fallback only appears when the onchain path stays blocked.</p>
+                        </div>
+                    </div>
+                    <div class="market-empty">Waiting for tasks...</div>
+                </div>
+            </section>
+            <section class="market-human">
+                <div class="market-card">
+                    <div class="block-header">
+                        <div>
+                            <h2>Human pool</h2>
+                            <p class="mvp-muted">Pre-screened fallback operators for community growth, merchant ops, and proof collection.</p>
+                        </div>
+                    </div>
+                    <div class="human-grid">
+                        <div class="human-card">
+                            <div class="human-head">
+                                <div>
+                                    <h3>Alex Chen</h3>
+                                    <p>Austin
+                                    <!-- -->
+                                    · 
+                                    <!-- -->
+                                    $55/hr</p>
+                                </div>
+                                <span class="status-pill status-ai_running">Available</span>
+                            </div>
+                            <div class="task-tags">
+                                <span class="tag-pill">verification</span>
+                                <span class="tag-pill">pickup</span>
+                                <span class="tag-pill">photo</span>
+                            </div>
+                            <span class="mvp-muted">Auto-dispatch enabled</span>
+                        </div>
+                        <div class="human-card">
+                            <div class="human-head">
+                                <div>
+                                    <h3>Maya Li</h3>
+                                    <p>Shanghai
+                                    <!-- -->
+                                    · 
+                                    <!-- -->
+                                    $42/hr</p>
+                                </div>
+                                <span class="status-pill status-ai_running">Available</span>
+                            </div>
+                            <div class="task-tags">
+                                <span class="tag-pill">onsite</span>
+                                <span class="tag-pill">timestamp</span>
+                                <span class="tag-pill">delivery</span>
+                            </div>
+                            <span class="mvp-muted">Auto-dispatch enabled</span>
+                        </div>
+                        <div class="human-card">
+                            <div class="human-head">
+                                <div>
+                                    <h3>Ryo Tanaka</h3>
+                                    <p>Tokyo
+                                    <!-- -->
+                                    · 
+                                    <!-- -->
+                                    $68/hr</p>
+                                </div>
+                                <span class="status-pill status-ai_failed">Busy</span>
+                            </div>
+                            <div class="task-tags">
+                                <span class="tag-pill">research</span>
+                                <span class="tag-pill">interview</span>
+                                <span class="tag-pill">report</span>
+                            </div>
+                            <span class="mvp-muted">Auto-dispatch enabled</span>
+                        </div>
+                        <div class="human-card">
+                            <div class="human-head">
+                                <div>
+                                    <h3>Samira K</h3>
+                                    <p>Dubai
+                                    <!-- -->
+                                    · 
+                                    <!-- -->
+                                    $75/hr</p>
+                                </div>
+                                <span class="status-pill status-ai_running">Available</span>
+                            </div>
+                            <div class="task-tags">
+                                <span class="tag-pill">signing</span>
+                                <span class="tag-pill">verification</span>
+                                <span class="tag-pill">rush</span>
+                            </div>
+                            <span class="mvp-muted">Auto-dispatch enabled</span>
+                        </div>
+                        <div class="human-card">
+                            <div class="human-head">
+                                <div>
+                                    <h3>Ben Hart</h3>
+                                    <p>Berlin
+                                    <!-- -->
+                                    · 
+                                    <!-- -->
+                                    $48/hr</p>
+                                </div>
+                                <span class="status-pill status-ai_running">Available</span>
+                            </div>
+                            <div class="task-tags">
+                                <span class="tag-pill">pickup</span>
+                                <span class="tag-pill">errands</span>
+                                <span class="tag-pill">proof</span>
+                            </div>
+                            <span class="mvp-muted">Auto-dispatch enabled</span>
+                        </div>
+                        <div class="human-card">
+                            <div class="human-head">
+                                <div>
+                                    <h3>Nina Zhou</h3>
+                                    <p>Singapore
+                                    <!-- -->
+                                    · 
+                                    <!-- -->
+                                    $62/hr</p>
+                                </div>
+                                <span class="status-pill status-ai_running">Available</span>
+                            </div>
+                            <div class="task-tags">
+                                <span class="tag-pill">photo</span>
+                                <span class="tag-pill">retail</span>
+                                <span class="tag-pill">audit</span>
+                            </div>
+                            <span class="mvp-muted">Auto-dispatch enabled</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <script src="/_next/static/chunks/webpack-bd08c9ace110afd1.js" async=""></script>
+        <script>
+            (self.__next_f = self.__next_f || []).push([0]);
+            self.__next_f.push([2, null])
+        </script>
+        <script>
+            self.__next_f.push([1, "1:HL[\"/_next/static/css/81c0990008e1743e.css\",\"style\"]\n"])
+        </script>
+        <script>
+            self.__next_f.push([1, "2:I[12846,[],\"\"]\n4:I[19107,[],\"ClientPageRoot\"]\n5:I[8101,[\"1839\",\"static/chunks/1839-dd3675c25f7e921a.js\",\"4884\",\"static/chunks/app/livedemo/page-5c38c169ccbf13cd.js\"],\"default\",1]\n6:I[4707,[],\"\"]\n7:I[36423,[],\"\"]\n8:I[1484,[\"9912\",\"static/chunks/339cd768-af8a7683309f4fc7.js\",\"3976\",\"static/chunks/2e13b93a-c54e337a78344829.js\",\"8227\",\"static/chunks/8227-564565d770434a37.js\",\"2711\",\"static/chunks/2711-13f96faf5da80031.js\",\"3185\",\"static/chunks/app/layout-c9f0adf248d601e4.js\"],\"default\"]\na:I[61060,[],\"\"]\nb:[]\n"])
+        </script>
+        <script>
+            self.__next_f.push([1, "0:[\"$\",\"$L2\",null,{\"buildId\":\"gMY8ILWfmmNZkqN6Fom0o\",\"assetPrefix\":\"\",\"urlParts\":[\"\",\"livedemo\"],\"initialTree\":[\"\",{\"children\":[\"livedemo\",{\"children\":[\"__PAGE__\",{}]}]},\"$undefined\",\"$undefined\",true],\"initialSeedData\":[\"\",{\"children\":[\"livedemo\",{\"children\":[\"__PAGE__\",{},[[\"$L3\",[\"$\",\"$L4\",null,{\"props\":{\"params\":{},\"searchParams\":{}},\"Component\":\"$5\"}],null],null],null]},[null,[\"$\",\"$L6\",null,{\"parallelRouterKey\":\"children\",\"segmentPath\":[\"children\",\"livedemo\",\"children\"],\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L7\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"notFoundStyles\":\"$undefined\"}]],null]},[[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/css/81c0990008e1743e.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\"}]],[\"$\",\"html\",null,{\"lang\":\"en\",\"children\":[\"$\",\"body\",null,{\"children\":[\"$\",\"$L8\",null,{\"children\":[\"$\",\"$L6\",null,{\"parallelRouterKey\":\"children\",\"segmentPath\":[\"children\"],\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L7\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":[[\"$\",\"title\",null,{\"children\":\"404: This page could not be found.\"}],[\"$\",\"div\",null,{\"style\":{\"fontFamily\":\"system-ui,\\\"Segoe UI\\\",Roboto,Helvetica,Arial,sans-serif,\\\"Apple Color Emoji\\\",\\\"Segoe UI Emoji\\\"\",\"height\":\"100vh\",\"textAlign\":\"center\",\"display\":\"flex\",\"flexDirection\":\"column\",\"alignItems\":\"center\",\"justifyContent\":\"center\"},\"children\":[\"$\",\"div\",null,{\"children\":[[\"$\",\"style\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}\"}}],[\"$\",\"h1\",null,{\"className\":\"next-error-h1\",\"style\":{\"display\":\"inline-block\",\"margin\":\"0 20px 0 0\",\"padding\":\"0 23px 0 0\",\"fontSize\":24,\"fontWeight\":500,\"verticalAlign\":\"top\",\"lineHeight\":\"49px\"},\"children\":\"404\"}],[\"$\",\"div\",null,{\"style\":{\"display\":\"inline-block\"},\"children\":[\"$\",\"h2\",null,{\"style\":{\"fontSize\":14,\"fontWeight\":400,\"lineHeight\":\"49px\",\"margin\":0},\"children\":\"This page could not be found.\"}]}]]}]}]],\"notFoundStyles\":[]}]}]}]}]],null],null],\"couldBeIntercepted\":false,\"initialHead\":[null,\"$L9\"],\"globalErrorComponent\":\"$a\",\"missingSlots\":\"$Wb\"}]\n"])
+        </script>
+        <script>
+            self.__next_f.push([1, "9:[[\"$\",\"meta\",\"0\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}],[\"$\",\"meta\",\"1\",{\"charSet\":\"utf-8\"}],[\"$\",\"title\",\"2\",{\"children\":\"ai2human — Human Fallback Infrastructure For Agents\"}],[\"$\",\"meta\",\"3\",{\"name\":\"description\",\"content\":\"ai2human keeps blocked agent work inside one auditable loop: planner precheck, human fallback, structured proof, verification, and conditional settlement on Base.\"}],[\"$\",\"meta\",\"4\",{\"name\":\"virtual-protocol-site-verification\",\"content\":\"bacbe8cc9ff3678b0185322d2139f085\"}],[\"$\",\"link\",\"5\",{\"rel\":\"icon\",\"href\":\"/brand/ai2human-dual-arrow-32.png\",\"sizes\":\"32x32\",\"type\":\"image/png\"}],[\"$\",\"link\",\"6\",{\"rel\":\"icon\",\"href\":\"/brand/ai2human-dual-arrow-64.png\",\"sizes\":\"64x64\",\"type\":\"image/png\"}],[\"$\",\"link\",\"7\",{\"rel\":\"icon\",\"href\":\"/brand/ai2human-dual-arrow-256.png\",\"sizes\":\"256x256\",\"type\":\"image/png\"}],[\"$\",\"link\",\"8\",{\"rel\":\"apple-touch-icon\",\"href\":\"/brand/ai2human-dual-arrow-180.png\",\"sizes\":\"180x180\",\"type\":\"image/png\"}]]\n3:null\n"])
+        </script>
+    </body>
+</html>
